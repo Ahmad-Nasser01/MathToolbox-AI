@@ -1,6 +1,6 @@
 # MathToolbox-AI: A Python Toolkit for CS301 Numerical Methods with Image and Voice Exercise Input
 
-CS301 Applied Math for Computing · Course Project Report · Team: *[student names]*
+CS301 Applied Math for Computing · Course Project Report · Student: Ahmad Nasser Mohammed Farhan (ID 231100438)
 
 ## 1. Problem and goals
 
