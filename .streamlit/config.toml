@@ -1,0 +1,6 @@
+[server]
+# Skip Streamlit's first-run email prompt and don't wait on stdin.
+headless = true
+
+[browser]
+gatherUsageStats = false

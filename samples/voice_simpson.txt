@@ -1,0 +1,1 @@
+Integrate x squared from zero to two using Simpson's one third rule with n equals four.

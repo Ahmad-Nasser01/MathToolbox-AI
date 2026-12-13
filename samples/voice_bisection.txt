@@ -1,0 +1,1 @@
+Use bisection for x cubed minus x minus two, between one and two, tolerance 0.001.

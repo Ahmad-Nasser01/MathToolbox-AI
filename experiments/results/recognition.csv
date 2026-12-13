@@ -1,0 +1,20 @@
+channel,input,method,method ok,solved correctly,recognised,confidence,latency [s]
+text,"Use bisection for f(x) = x^3 - x - 2 on [1, 2] with toleranc",bisection,True,True,,,
+text,"∫₀² x² dx Simpson's 1/3, n = 4",simpson13,True,True,,,
+text,"\int_{0}^{1} e^{x} dx, trapezoidal, n = 50",trapezoidal,True,True,,,
+text,"Newton-Raphson f(x) = cos(x) - x, x0 = 1",newton,True,True,,,
+text,"secant for e^x - 3x, x0 = 0, x1 = 1",secant,True,True,,,
+text,"Solve 2x + y - z = 8, -3x - y + 2z = -11, -2x + y + 2z = -3",gauss,True,True,,,
+text,"Lagrange x = [1, 2, 4], y = [1, 4, 16], estimate f(3)",lagrange,True,True,,,
+text,"RK4 y' = x + y, y(0) = 1, h = 0.1, find y(0.5)",rk4,True,True,,,
+text,Find a root of x^2 - 2 between 1 and 2,bisection,True,True,,,
+text,"Shopping list: milk, eggs",,True,True,,,
+image (local OCR),integral_simpson.png,simpson13,True,True,"S。x dx 2 / Integrate x^2 from 0 to 2 / using Simpson's 1/3 rule, n = 4",0.921,3.66
+image (local OCR),bisection_printed.png,bisection,True,True,"Use bisection to find the root of / f(x) = x^3 - x - 2 on [1, 2] / tolerance 0.001",0.933,2.13
+image (local OCR),gauss_system.png,gauss,True,True,Solve by Gaussian elimination: / 2x + y - z = 8 / -3x-y + 2z =-11 / -2x+ y+ 2z=-3,0.92,2.58
+image (local OCR),newton_handwritten.png,newton,True,True,"Newtow-Raphsow / f(x) = cos(x) -x / x0 = 1, tol = 0.000001",0.934,1.88
+image (local OCR),not_math.png,,True,True,"Shopping list: milk, eggs, bread",0.997,2.86
+voice (Whisper base.en),voice_bisection.wav,bisection,True,True,"Use bisection for x cubed minus x minus two, between one and two, tolerance 0.001.",0.962,2.43
+voice (Whisper base.en),voice_simpson.wav,simpson13,True,True,Integrate x squared from zero to two using Simpson's one-third rule with n equals four.,0.939,0.87
+voice (Whisper base.en),voice_newton.wav,newton,True,True,"Use Newton's method for x squared minus two, starting at one.",0.937,0.79
+voice (Whisper base.en),voice_rk4.wav,rk4,True,True,"Use Runge-Kutta for y prime equals x plus y, y of 0 equals 1, step size 0.1, find y of 0.5.",0.94,1.0

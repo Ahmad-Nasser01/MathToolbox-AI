@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
+
+# local setup helpers (not part of the project)
+fix_env.bat
+setup_log.txt
+git_commit.bat

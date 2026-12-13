@@ -1,0 +1,1 @@
+Use Newton's method for x squared minus two, starting at one.
